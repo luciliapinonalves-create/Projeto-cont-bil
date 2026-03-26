@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Núcleo Contábil | Protótipo Interno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">N</div>
+        <div>
+          <div class="brand-title">Núcleo Contábil</div>
+          <div class="brand-subtitle">Protótipo interno</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-screen="dashboard">Dashboard</button>
+        <button class="nav-item" data-screen="clients">Clientes</button>
+        <button class="nav-item" data-screen="tasks">Tarefas</button>
+        <button class="nav-item" data-screen="pending">Pendências</button>
+        <button class="nav-item" data-screen="knowledge">Biblioteca</button>
+        <button class="nav-item" data-screen="copilot">Copiloto IA</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="mini-card">
+          <p class="mini-label">Operação do dia</p>
+          <p class="mini-value">87%</p>
+          <p class="mini-text">Fluxo saudável</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Dashboard</h1>
+          <p id="page-subtitle">Visão geral inteligente da operação do escritório</p>
+        </div>
+        <div class="topbar-actions">
+          <input type="text" class="search" placeholder="Buscar cliente, tarefa ou SOP..." />
+          <button class="primary-btn">Novo registro</button>
+        </div>
+      </header>
+
+      <section id="screen-dashboard" class="screen active">
+        <div class="hero-panel">
+          <div>
+            <p class="eyebrow">NÚCLEO CONTÁBIL</p>
+            <h2>Seu centro operacional interno com visão, controle e inteligência.</h2>
+            <p class="hero-copy">
+              Este protótipo mostra como o escritório pode centralizar clientes, tarefas,
+              pendências, processos internos e apoio com IA em uma única plataforma.
+            </p>
+          </div>
+          <div class="status-badge">
+            <span class="dot"></span>
+            Ambiente protótipo
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-label">Tarefas vencidas</p>
+            <p class="stat-value">12</p>
+            <p class="stat-meta danger">+3 nas últimas 24h</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Pendências críticas</p>
+            <p class="stat-value">08</p>
+            <p class="stat-meta warning">4 aguardando cliente</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Clientes em risco</p>
+            <p class="stat-value">05</p>
+            <p class="stat-meta warning">2 com atraso recorrente</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Processos concluídos</p>
+            <p class="stat-value">41</p>
+            <p class="stat-meta success">+11% nesta semana</p>
+          </article>
+        </div>
+
+        <div class="panel-grid">
+          <section class="panel">
+            <div class="panel-header">
+              <h3>Fila operacional por setor</h3>
+              <span>Hoje</span>
+            </div>
+            <div class="queue-list">
+              <div class="queue-item"><span>Fiscal</span><strong>18</strong></div>
+              <div class="queue-item"><span>Contábil</span><strong>09</strong></div>
+              <div class="queue-item"><span>DP</span><strong>06</strong></div>
+              <div class="queue-item"><span>Societário</span><strong>03</strong></div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <h3>Alertas prioritários</h3>
+              <span>Em tempo real</span>
+            </div>
+            <div class="alert-list">
+              <div class="alert-item critical">Cliente Alpha sem extrato bancário da competência</div>
+              <div class="alert-item">Folha da empresa Solar aguardando revisão sênior</div>
+              <div class="alert-item">3 tarefas sem responsável atribuído</div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="screen-clients" class="screen">
+        <div class="section-header">
+          <h2>Clientes</h2>
+          <p>Centralize status, risco operacional, regime tributário e responsável.</p>
+        </div>
+        <div class="table-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Cliente</th>
+                <th>Regime</th>
+                <th>Responsável</th>
+                <th>Status do mês</th>
+                <th>Risco</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Alpha Medical</td>
+                <td>Simples Nacional</td>
+                <td>Marina</td>
+                <td><span class="pill pill-warning">Pendências</span></td>
+                <td><span class="pill pill-danger">Alto</span></td>
+              </tr>
+              <tr>
+                <td>Solar Engenharia</td>
+                <td>Lucro Presumido</td>
+                <td>Paulo</td>
+                <td><span class="pill pill-info">Em andamento</span></td>
+                <td><span class="pill">Médio</span></td>
+              </tr>
+              <tr>
+                <td>Vértice Digital</td>
+                <td>Simples Nacional</td>
+                <td>Ana</td>
+                <td><span class="pill pill-success">Em dia</span></td>
+                <td><span class="pill pill-success">Baixo</span></td>
+              </tr>
+              <tr>
+                <td>Nova Linha Comércio</td>
+                <td>Lucro Real</td>
+                <td>Felipe</td>
+                <td><span class="pill pill-warning">Aguardando docs</span></td>
+                <td><span class="pill pill-danger">Alto</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="screen-tasks" class="screen">
+        <div class="section-header">
+          <h2>Tarefas</h2>
+          <p>Visualize execução, prioridade, responsáveis e estágio das rotinas.</p>
+        </div>
+        <div class="kanban-grid">
+          <div class="kanban-column">
+            <div class="kanban-title">Nova</div>
+            <div class="task-card">
+              <h4>Conferir notas de fevereiro</h4>
+              <p>Cliente: Alpha Medical</p>
+              <span class="pill pill-warning">Prioridade alta</span>
+            </div>
+          </div>
+          <div class="kanban-column">
+            <div class="kanban-title">Em andamento</div>
+            <div class="task-card">
+              <h4>Fechamento contábil</h4>
+              <p>Cliente: Solar Engenharia</p>
+              <span class="pill pill-info">Responsável: Paulo</span>
+            </div>
+          </div>
+          <div class="kanban-column">
+            <div class="kanban-title">Revisão</div>
+            <div class="task-card">
+              <h4>Folha mensal</h4>
+              <p>Cliente: Vértice Digital</p>
+              <span class="pill">Aguardando sênior</span>
+            </div>
+          </div>
+          <div class="kanban-column">
+            <div class="kanban-title">Concluída</div>
+            <div class="task-card">
+              <h4>Apuração fiscal</h4>
+              <p>Cliente: Solare Casa</p>
+              <span class="pill pill-success">Concluída hoje</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="screen-pending" class="screen">
+        <div class="section-header">
+          <h2>Pendências</h2>
+          <p>Veja tudo o que está travando a operação e exigindo acompanhamento.</p>
+        </div>
+        <div class="list-card">
+          <div class="list-row">
+            <div>
+              <strong>Extrato bancário não enviado</strong>
+              <p>Alpha Medical • competência 02/2026</p>
+            </div>
+            <span class="pill pill-danger">Crítico</span>
+          </div>
+          <div class="list-row">
+            <div>
+              <strong>Folha aguardando validação</strong>
+              <p>Solar Engenharia • revisão sênior</p>
+            </div>
+            <span class="pill pill-warning">Atenção</span>
+          </div>
+          <div class="list-row">
+            <div>
+              <strong>Contrato social incompleto</strong>
+              <p>Nova Linha Comércio • societário</p>
+            </div>
+            <span class="pill">Normal</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="screen-knowledge" class="screen">
+        <div class="section-header">
+          <h2>Biblioteca Operacional</h2>
+          <p>Procedimentos, SOPs, respostas padrão e memória técnica do escritório.</p>
+        </div>
+        <div class="knowledge-grid">
+          <article class="knowledge-card">
+            <p class="tag">Fiscal</p>
+            <h4>Checklist de fechamento mensal</h4>
+            <p>Passo a passo padrão para conferência e encerramento mensal.</p>
+          </article>
+          <article class="knowledge-card">
+            <p class="tag">DP</p>
+            <h4>Resposta padrão sobre pró-labore</h4>
+            <p>Modelo aprovado pelo escritório para comunicação interna e externa.</p>
+          </article>
+          <article class="knowledge-card">
+            <p class="tag">Societário</p>
+            <h4>Abertura de empresa</h4>
+            <p>Fluxo interno, documentos obrigatórios e validações antes do protocolo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="screen-copilot" class="screen">
+        <div class="section-header">
+          <h2>Copiloto IA</h2>
+          <p>Assistente interno para orientar colaboradores com base na operação.</p>
+        </div>
+        <div class="copilot-card">
+          <div class="chat-box" id="chatBox">
+            <div class="bubble bot">
+              Olá. Posso te ajudar com procedimentos internos, tarefas, pendências e SOPs.
+            </div>
+          </div>
+          <div class="copilot-input-row">
+            <input id="copilotInput" type="text" placeholder="Ex.: o que falta para fechar a Alpha Medical?" />
+            <button id="sendCopilot" class="primary-btn">Perguntar</button>
+          </div>
+          <div class="suggestions">
+            <button class="suggestion-chip">Checklist de fechamento mensal</button>
+            <button class="suggestion-chip">Pendências da Alpha Medical</button>
+            <button class="suggestion-chip">Resposta padrão sobre pró-labore</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
